@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+supabase
+bcrypt
+python-dotenv
+python-jose[cryptography]
+pytest
+httpx
